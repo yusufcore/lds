@@ -52,7 +52,8 @@ int peek(struct Stack st, int index){   // finding an element at a given positio
     }
     return x;
 }
-int isEmpty(struct Stack st){
+
+int isEmpty(struct Stack st){   // isEmpty condition
     if(st.top==-1){
         return 1;
     }else{
@@ -60,7 +61,7 @@ int isEmpty(struct Stack st){
     }
 }
 
-int isFull(struct Stack st){
+int isFull(struct Stack st){   // isFull condition
     return st.top==st.size-1;
 }
 
@@ -77,4 +78,7 @@ int main(){
     
     printf("%d \n", peek(st, 3));
     display(st);
+
+    return 0;
+
 }
