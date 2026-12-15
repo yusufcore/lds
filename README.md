@@ -1,4 +1,4 @@
-# Linear Data Structures in C
+# Linear Data Structures using C Language
 
 A structured collection of data structure implementations and fundamental programming concepts written in **C**. This repository focuses on understanding how data structures work internally, implementing them from scratch, and exploring their underlying operations through practical programs.
 
